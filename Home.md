@@ -11,6 +11,8 @@ It can be controlled with a Plexamp client on another device, like your smartpho
 
 Release-notes:<br /> https://forums.plex.tv/t/plexamp-for-raspberry-pi-release-notes/368282
 
+Please note, below information is for illustrative purposes only, and was what was used in this project. This is in no way exhaustive, or limiting what you can use for your project.
+
 HifiBerry cards:<br /> https://www.hifiberry.com
 
 The HifiBerry clone (PiFi Digi+) used for testing:<br /> https://www.fasttech.com/p/5137000
@@ -19,8 +21,15 @@ Alternative HifiBerry clone (PiFi DAC+) card:<br /> https://www.fasttech.com/p/5
 
 More info on the PiFi Digi+ card:<br /> https://www.nielsmayer.com/xwiki/bin/view/Raspberry+Pi/Kodi+Audio+Heaven+With+PiFi+Digi+SPDIF+HAT+and+External+DAC
 
+Power-supply used for minimizing noise from power-grid:<br /> <br />
+<img src="https://github.com/odinb/bash-plexamp-installer/blob/main/ifi_PSU.jpg" width="150">
+<br />
+<br /> https://www.amazon.com/iPower-Supply-International-Travel-Adapters/dp/B01GNNXP0Y/
+
+
 Case used for fan-less design:<br /> <br />
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/CNC_Heatsink-case.jpg" width="300">
+<br />
 <br /> https://www.amazon.com/Geekworm-Raspberry-Ultra-Thin-Aluminum-Compatible/dp/B07X5Y81C6/
 
 With additional HAT-cover:<br /> https://www.amazon.com/Raspberry-Universal-Protective-Geekworm-Enclosure/dp/B074T7D1V5
