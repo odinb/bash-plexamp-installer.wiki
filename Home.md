@@ -15,9 +15,11 @@ Please note, below information is for illustrative purposes only, and was what w
 
 HifiBerry cards:<br /> https://www.hifiberry.com
 
-The HifiBerry clone (PiFi Digi+) used for testing:<br /> https://www.fasttech.com/p/5137000
+[The HifiBerry clone (PiFi Digi+) used for testing:](https://www.fasttech.com/p/5137000)
+<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DIGI_Plus.jpg" width="400">
 
-Alternative HifiBerry clone (PiFi DAC+) card:<br /> https://www.fasttech.com/p/5136900
+[Alternative HifiBerry clone (PiFi DAC+) card:](https://www.fasttech.com/p/5136900)
+<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DAC_Plus.jpg" width="400">
 
 More info on the PiFi Digi+ card:<br /> https://www.nielsmayer.com/xwiki/bin/view/Raspberry+Pi/Kodi+Audio+Heaven+With+PiFi+Digi+SPDIF+HAT+and+External+DAC
 
@@ -28,11 +30,9 @@ Power-supply used for minimizing noise from power-grid:<br /> <br />
 
 
 Case used for fan-less design:<br /> <br />
-eBay: <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/s-l500.jpg" width="300">
-Amazon: <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/CNC_Heatsink-case.jpg" width="300">
+[eBay](https://www.ebay.com/itm/RASPBERRY-PI-CNC-CASE-for-2B-3B-3B-4B-Raspberry-Pi-CNC-Aluminum-Alloy-Case/274109841158): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/s-l500.jpg" width="300">
+[Amazon](https://www.amazon.com/Geekworm-Raspberry-Ultra-Thin-Aluminum-Compatible/dp/B07X5Y81C6/): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/CNC_Heatsink-case.jpg" width="300">
 <br />
-<br /> https://www.ebay.com/itm/RASPBERRY-PI-CNC-CASE-for-2B-3B-3B-4B-Raspberry-Pi-CNC-Aluminum-Alloy-Case/274109841158
-<br /> https://www.amazon.com/Geekworm-Raspberry-Ultra-Thin-Aluminum-Compatible/dp/B07X5Y81C6/
 
 With additional HAT-cover:<br /> https://www.amazon.com/Raspberry-Universal-Protective-Geekworm-Enclosure/dp/B074T7D1V5
 
