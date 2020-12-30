@@ -7,7 +7,7 @@ It has been tested on the "2020-08-20-raspios-buster-armhf-lite" and "2020-12-02
 It should also work on the "DietPi_RPi-ARMv6-Buster" image, but cannot be guaranteed.<br />
 
 This script will install NodeJS 9, configure HiFiBerry-HAT if you choose to, or set HDMI-as default for audio out, and installs Plexamp-v2.0.0-rPi-beta.2.
-Plexamp will then runb headless on the Raspberry Pi.
+Plexamp will then run headless on the Raspberry Pi.
 It can be controlled with a Plexamp client on another device, like your smartphone or desktop computer.
 
 Release-notes:<br /> https://forums.plex.tv/t/plexamp-for-raspberry-pi-release-notes/368282
