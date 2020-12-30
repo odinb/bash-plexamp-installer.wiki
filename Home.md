@@ -28,8 +28,10 @@ Power-supply used for minimizing noise from power-grid:<br /> <br />
 
 
 Case used for fan-less design:<br /> <br />
-<img src="https://github.com/odinb/bash-plexamp-installer/blob/main/CNC_Heatsink-case.jpg" width="300">
+eBay: <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/s-l500.jpg" width="300">
+Amazon: <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/CNC_Heatsink-case.jpg" width="300">
 <br />
+<br /> https://www.ebay.com/itm/RASPBERRY-PI-CNC-CASE-for-2B-3B-3B-4B-Raspberry-Pi-CNC-Aluminum-Alloy-Case/274109841158
 <br /> https://www.amazon.com/Geekworm-Raspberry-Ultra-Thin-Aluminum-Compatible/dp/B07X5Y81C6/
 
 With additional HAT-cover:<br /> https://www.amazon.com/Raspberry-Universal-Protective-Geekworm-Enclosure/dp/B074T7D1V5
