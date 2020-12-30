@@ -27,7 +27,7 @@ To enable: in /boot/config.txt, for Wheezy and older, add:<br />
 To enable: in /boot/config.txt, for Jesse and newer, add:<br />
 `dtoverlay=lirc-rpi:gpio_in_pin=26`<br />
 
-[GPIO](https://raw.githubusercontent.com/odinb/bash-plexamp-installer/main/GPIO.png "ALT TEXT")
+![GPIO Raspberry Pi](https://raw.githubusercontent.com/odinb/bash-plexamp-installer/main/GPIO.png)
 
 ## Burning the image.
 Burn the OS-image to the Micro-SD card using etcher (or app of your choice).
