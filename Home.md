@@ -1,6 +1,7 @@
-# PlexAmp Headless Music-player for Raspberry Pi with armv7l HW.
+# PlexAmp Headless Music-player for Raspberry Pi
+Based on armv7l HW.
 
-This is based on the "Raspberry Pi OS Lite" image.<br />
+This is assuming the the "Raspberry Pi OS Lite" image.<br />
 It has been tested on the "2020-08-20-raspios-buster-armhf-lite" and "2020-12-02-raspios-buster-armhf-lite" image.<br />
 It should also work on the "DietPi_RPi-ARMv6-Buster" image, but cannot be guaranteed.<br />
 
