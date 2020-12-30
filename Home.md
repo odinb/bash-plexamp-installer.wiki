@@ -2,10 +2,14 @@
 Based on armv7l HW.
 
 This is assuming the the "Raspberry Pi OS Lite" image.<br />
-It has been tested on the "2020-08-20-raspios-buster-armhf-lite" and "2020-12-02-raspios-buster-armhf-lite" image.<br />
+<br />
+It has been tested on following images:<br />
+"2020-08-20-raspios-buster-armhf-lite"<br />
+"2020-12-02-raspios-buster-armhf-lite"<br />
 It should also work on the "DietPi_RPi-ARMv6-Buster" image, but cannot be guaranteed.<br />
 
-This script will install NodeJS 9, configure HiFiBerry-HAT if you choose to, or set HDMI-as default for audio out, and installs Plexamp-v2.0.0-rPi-beta.2.
+## Script
+The script will install NodeJS 9, configure HiFiBerry-HAT if you choose to, or set HDMI-as default for audio out, and installs Plexamp-v2.0.0-rPi-beta.2.
 Plexamp will then run headless on the Raspberry Pi.
 It can be controlled with a Plexamp client on another device, like your smartphone or desktop computer.
 
@@ -13,6 +17,7 @@ Release-notes:<br /> https://forums.plex.tv/t/plexamp-for-raspberry-pi-release-n
 
 Please note, below information is for illustrative purposes only, and was what was used in this project. This is in no way exhaustive, or limiting what you can use for your project.
 
+## Hardware, sound
 HifiBerry cards:<br /> https://www.hifiberry.com
 
 [The HifiBerry clone (PiFi Digi+) used for testing:](https://www.fasttech.com/p/5137000)
@@ -23,12 +28,13 @@ HifiBerry cards:<br /> https://www.hifiberry.com
 
 More info on the PiFi Digi+ card:<br /> https://www.nielsmayer.com/xwiki/bin/view/Raspberry+Pi/Kodi+Audio+Heaven+With+PiFi+Digi+SPDIF+HAT+and+External+DAC
 
+## Hardware, PSU
 Power-supply used for minimizing noise from power-grid:<br /> <br />
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/ifi_PSU.jpg" width="150">
 <br />
 <br /> https://www.amazon.com/iPower-Supply-International-Travel-Adapters/dp/B01GNNXP0Y/
 
-
+## Hardware, case
 Case used for fan-less design:<br /> <br />
 [eBay](https://www.ebay.com/itm/RASPBERRY-PI-CNC-CASE-for-2B-3B-3B-4B-Raspberry-Pi-CNC-Aluminum-Alloy-Case/274109841158): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/s-l500.jpg" width="300">
 [Amazon](https://www.amazon.com/Geekworm-Raspberry-Ultra-Thin-Aluminum-Compatible/dp/B07X5Y81C6/): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/CNC_Heatsink-case.jpg" width="300">
