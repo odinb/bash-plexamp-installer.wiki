@@ -1,5 +1,3 @@
-Welcome to the bash-plexamp-installer wiki!
-
 # PlexAmp-installer for Raspberry Pi with armv7l HW.
 
 This is based on the "Raspberry Pi OS Lite" image.<br />
