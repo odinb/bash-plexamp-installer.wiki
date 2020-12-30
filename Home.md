@@ -10,13 +10,13 @@ It can be controlled with a Plexamp client on another device, like your smartpho
 
 Release-notes:<br /> https://forums.plex.tv/t/plexamp-for-raspberry-pi-release-notes/368282
 
-Hifiberry cards:<br /> https://www.hifiberry.com
+HifiBerry cards:<br /> https://www.hifiberry.com
 
-The soundcard (PiFi Digi+) used for testing:<br /> https://www.fasttech.com/p/5137000
+The HifiBerry clone (PiFi Digi+) used for testing:<br /> https://www.fasttech.com/p/5137000
 
 More info on the card:<br /> https://www.nielsmayer.com/xwiki/bin/view/Raspberry+Pi/Kodi+Audio+Heaven+With+PiFi+Digi+SPDIF+HAT+and+External+DAC
 
-Alternative budget (PiFi DAC+) card:<br /> https://www.fasttech.com/p/5136900
+Alternative HifiBerry clone (PiFi DAC+) card:<br /> https://www.fasttech.com/p/5136900
 
 Optional, not part of script:<br />
 Both of these PiFi-cards come with IR-sensor that works with lirc. However, there's GPIO conflicts by default.<br />
