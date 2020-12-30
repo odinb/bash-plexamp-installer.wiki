@@ -15,12 +15,19 @@ HifiBerry cards:<br /> https://www.hifiberry.com
 
 The HifiBerry clone (PiFi Digi+) used for testing:<br /> https://www.fasttech.com/p/5137000
 
-More info on the card:<br /> https://www.nielsmayer.com/xwiki/bin/view/Raspberry+Pi/Kodi+Audio+Heaven+With+PiFi+Digi+SPDIF+HAT+and+External+DAC
-
 Alternative HifiBerry clone (PiFi DAC+) card:<br /> https://www.fasttech.com/p/5136900
 
+More info on the PiFi Digi+ card:<br /> https://www.nielsmayer.com/xwiki/bin/view/Raspberry+Pi/Kodi+Audio+Heaven+With+PiFi+Digi+SPDIF+HAT+and+External+DAC
+
+Case used for fan-less design:<br /> <br />
+<img src="https://github.com/odinb/bash-plexamp-installer/blob/main/CNC_Heatsink-case.jpg" width="300">
+<br /> https://www.amazon.com/Geekworm-Raspberry-Ultra-Thin-Aluminum-Compatible/dp/B07X5Y81C6/
+
+With additional HAT-cover:<br /> https://www.amazon.com/Raspberry-Universal-Protective-Geekworm-Enclosure/dp/B074T7D1V5
+
+## Infrared-sensor
 Optional, not part of script:<br />
-Both of these PiFi-cards come with IR-sensor that works with lirc. However, there's GPIO conflicts by default.<br />
+Both of these clone PiFi-cards come with IR-sensor that works with lirc. However, there's GPIO conflicts by default.<br />
 To disable/remove conflict: in /etc/modprobe.d/raspi-blacklist.conf, add:<br />
 `blacklist lirc_rpi`<br />
 To enable: in /boot/config.txt, for Wheezy and older, add:<br />
