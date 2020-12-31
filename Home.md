@@ -56,6 +56,6 @@ Please remember, GPIO-number is not same as PIN-number, see image below.
 
 <img src="https://raw.githubusercontent.com/odinb/bash-plexamp-installer/main/GPIO.png" width="800">
 
-## Burning the image.
+## Burning the image, and running the setup script.
 See instructions here:<br />
 https://github.com/odinb/bash-plexamp-installer/blob/main/README.md
