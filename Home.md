@@ -40,7 +40,12 @@ Case used for fan-less design:<br /> <br />
 [Amazon](https://www.amazon.com/Geekworm-Raspberry-Ultra-Thin-Aluminum-Compatible/dp/B07X5Y81C6/): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/CNC_Heatsink-case.jpg" width="300">
 <br />
 
-With additional HAT-cover:<br /> https://www.amazon.com/Raspberry-Universal-Protective-Geekworm-Enclosure/dp/B074T7D1V5
+With additional HAT-cover:<br /> https://www.amazon.com/Raspberry-Universal-Protective-Geekworm-Enclosure/dp/B074T7D1V5<br />
+<img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp-HAT.jpg" width="300">
+<br />
+
+With additional HAT-cover and doorstep to stop it from moving around:<br /> https://www.amazon.com/gp/product/B01MFEC211<br />
+<img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp-HAT2.jpg" width="300">
 
 ## Infrared-sensor
 Optional, not part of script:<br />
