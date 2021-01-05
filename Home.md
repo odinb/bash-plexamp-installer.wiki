@@ -44,7 +44,7 @@ With additional HAT-cover:<br /> https://www.amazon.com/Raspberry-Universal-Prot
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp-HAT.jpg" width="300">
 <br />
 
-With additional HAT-cover and doorstep to stop it from moving around:<br /> https://www.amazon.com/gp/product/B01MFEC211<br />
+With additional HAT-cover and doorstep to stop it from moving around/slide off:<br /> https://www.amazon.com/gp/product/B01MFEC211<br />
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp-HAT2.jpg" width="300">
 
 ## Infrared-sensor
