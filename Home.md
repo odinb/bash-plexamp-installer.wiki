@@ -36,7 +36,7 @@ Power-supply used for minimizing noise from power-grid:<br /> <br />
 
 ## Hardware, case
 Case used for fan-less design:<br /> <br />
-[eBay](https://www.ebay.com/itm/403343665172?hash=item5de927e814:g:bx8AAOSwaaZhsMgh): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/s-l500.jpg" width="300">
+[eBay](https://www.ebay.com/itm/353758317044?hash=item525da389f4:g:TDUAAOSwPmhhgz6Y): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/s-l500.jpg" width="300">
 [Amazon](https://www.amazon.com/Geekworm-Raspberry-Ultra-Thin-Aluminum-Compatible/dp/B07X5Y81C6/): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/CNC_Heatsink-case.jpg" width="300">
 <br />
 
