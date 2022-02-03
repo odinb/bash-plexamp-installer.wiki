@@ -1,6 +1,16 @@
 # PlexAmp Headless Music-player for Raspberry Pi
 Based on armv7l HW.
 
+NOTE!!!
+
+Currently this script is broken due to updates of how the authentication happens with the plex-server, and it does not look like that will be fixed, see more here:
+https://forums.plex.tv/t/plexamp-raspberry-pi-certificate-expired/747294
+
+But looks like a new version of this client is in the works:
+https://forums.plex.tv/t/future-of-plexamp-on-raspberry-pi/717577
+
+NOTE!!!
+
 This is assuming the the "Raspberry Pi OS Lite" image.<br />
 <br />
 It has been tested on following images:<br />
