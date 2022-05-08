@@ -1,5 +1,5 @@
 # PlexAmp Headless Music-player for Raspberry Pi
-Based on ARMv7 & ARMv8 HW.
+Based on ARM64 HW.
 
 This is assuming the the "Raspberry Pi OS Lite" image.<br />
 <br />
