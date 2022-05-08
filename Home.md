@@ -8,7 +8,7 @@ It has been tested on following images:<br />
 It should also work on the "DietPi_RPi-ARMv6-Buster" image, but has not been tested/cannot be guaranteed.<br />
 
 ## Script
-The script will install node.v12, configure HiFiBerry-HAT if you choose to, or set HDMI-as default for audio out, and installs Plexamp-Linux-arm64-v4.2.2-beta.3.
+The script will install node.v12, configure HiFiBerry-HAT if you choose to, or set HDMI-as default for audio out, and installs Plexamp-Linux-arm64-v4.2.2.
 Plexamp will then run headless on the Raspberry Pi.
 It can be controlled with a Plexamp client on another device, like your smartphone or desktop computer.
 
