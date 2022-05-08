@@ -1,29 +1,18 @@
 # PlexAmp Headless Music-player for Raspberry Pi
-Based on armv7l HW.
-
-NOTE!!!
-
-Currently this script is broken due to updates of how the authentication happens with the plex-server, and it does not look like that will be fixed, see more here:
-https://forums.plex.tv/t/plexamp-raspberry-pi-certificate-expired/747294
-
-But looks like a new version of this client is in the works:
-https://forums.plex.tv/t/future-of-plexamp-on-raspberry-pi/717577
-
-NOTE!!!
+Based on ARMv7 & ARMv8 HW.
 
 This is assuming the the "Raspberry Pi OS Lite" image.<br />
 <br />
 It has been tested on following images:<br />
-"2020-08-20-raspios-buster-armhf-lite"<br />
-"2020-12-02-raspios-buster-armhf-lite"<br />
-It should also work on the "DietPi_RPi-ARMv6-Buster" image, but cannot be guaranteed.<br />
+"2022-04-07-raspios-bullseye-arm64-lite"<br />
+It should also work on the "DietPi_RPi-ARMv6-Buster" image, but has not been tested/cannot be guaranteed.<br />
 
 ## Script
-The script will install NodeJS 9, configure HiFiBerry-HAT if you choose to, or set HDMI-as default for audio out, and installs Plexamp-v2.0.0-rPi-beta.2.
+The script will install node.v12, configure HiFiBerry-HAT if you choose to, or set HDMI-as default for audio out, and installs Plexamp-Linux-arm64-v4.2.2-beta.1c.
 Plexamp will then run headless on the Raspberry Pi.
 It can be controlled with a Plexamp client on another device, like your smartphone or desktop computer.
 
-Release-notes:<br /> https://forums.plex.tv/t/plexamp-for-raspberry-pi-release-notes/368282
+Release-notes:<br /> https://forums.plex.tv/t/future-of-plexamp-on-raspberry-pi/717577/161
 
 Please note, below information is for illustrative purposes only, and was what was used in this project. This is in no way exhaustive, or limiting what you can use for your project.
 
