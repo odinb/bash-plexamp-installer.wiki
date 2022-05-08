@@ -30,6 +30,7 @@ More info on the PiFi Digi+ card:<br /> https://www.nielsmayer.com/xwiki/bin/vie
 ## Hardware, PSU
 Power-supply used for minimizing noise from power-grid:<br /> <br />
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/ifi_PSU.jpg" width="150">
+<img src="https://github.com/odinb/bash-plexamp-installer/blob/main/pifi_new.jpg" width="150">
 <br />
 <br /> https://www.amazon.com/iPower-Noise-Power-Supply-Adapter/dp/B0847SVCKT/130-5090343-5619340
 
