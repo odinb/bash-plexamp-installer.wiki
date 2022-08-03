@@ -20,10 +20,10 @@ Please note, below information is for illustrative purposes only, and was what w
 HifiBerry cards:<br /> https://www.hifiberry.com
 
 [The HifiBerry clone (PiFi Digi+) used for testing:](https://www.aliexpress.com/item/32998739264.html)
-<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DIGI_Plus.jpeg" width="500">
+<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DIGI_Plus.jpeg" width="300">
 
 [Alternative HifiBerry clone (PiFi DAC+) card:](https://www.aliexpress.com/item/2255800477664436.html)
-<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DAC_Plus.jpg" width="230">
+<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DAC_Plus.jpg" width="300">
 
 More info on the PiFi Digi+ card:<br /> https://www.nielsmayer.com/xwiki/bin/view/Raspberry+Pi/Kodi+Audio+Heaven+With+PiFi+Digi+SPDIF+HAT+and+External+DAC
 
