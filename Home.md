@@ -3,9 +3,7 @@ Based on ARM64 HW.
 
 This is assuming the the "Raspberry Pi OS Lite" image.<br />
 <br />
-It has been tested on following images:<br />
-"2022-04-07-raspios-bullseye-arm64-lite"<br />
-It should also work on the "DietPi_RPi-ARMv6-Buster" image, but has not been tested/cannot be guaranteed.<br />
+
 
 ## Script
 The script will install nodeJS.v12, configure HiFiBerry-HAT if you choose to, or set HDMI-as default for audio out, and installs Plexamp-Linux-headless.
