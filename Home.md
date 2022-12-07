@@ -50,7 +50,7 @@ With additional HAT-cover and doorstep to stop it from moving around/slide off:<
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp-HAT2.jpg" width="300">
 
 [Alternative case for the HifiBerry clone (PiFi Digi+):](https://www.fasttech.com/p/5137000)
-<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/pifi-case-alt.jpg" width="300">
+<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/pifi-case-alt.jpg" width="500">
 
 ## Infrared-sensor
 Optional, not part of script:<br />
