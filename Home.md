@@ -19,7 +19,7 @@ HifiBerry cards:<br /> https://www.hifiberry.com
 
 [The HifiBerry clone (PiFi Digi+) used for testing:](https://www.aliexpress.us/item/2251832672966709.html)
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DIGI_Plus.jpeg" width="300">
-[Second link for it:](https://www.aliexpress.us/item/2251832602908689.html)
+<br /> [Second link for it:](https://www.aliexpress.us/item/2251832602908689.html)
 <br /> 
 
 [Alternative HifiBerry clone (PiFi DAC+) card:](https://www.aliexpress.com/item/2255800477664436.html)
