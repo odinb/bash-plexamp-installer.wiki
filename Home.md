@@ -10,7 +10,7 @@ The script will install nodeJS.v12, configure HiFiBerry-HAT or allo-HAT if you c
 Plexamp will then run headless on the Raspberry Pi.
 It can be controlled with a Plexamp client on another device, like your smartphone or desktop computer.
 
-Release-notes:<br /> https://forums.plex.tv/t/plexamp-release-notes/221280/46
+Release-notes:<br /> https://forums.plex.tv/t/plexamp-release-notes/221280/53
 
 Please note, below information is for illustrative purposes only, and was what was used in this project. This is in no way exhaustive, or limiting what you can use for your project.
 
