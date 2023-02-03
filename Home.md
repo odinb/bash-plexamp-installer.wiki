@@ -49,7 +49,7 @@ With additional HAT-cover:<br /> https://www.amazon.com/Raspberry-Universal-Prot
 With additional HAT-cover and doorstep to stop it from moving around/slide off:<br /> https://www.amazon.com/gp/product/B01MFEC211<br />
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp-HAT2.jpg" width="300">
 
-[Alternative case for the HifiBerry clone (PiFi Digi+):](https://www.fasttech.com/p/5137000)
+[Alternative case for the HifiBerry clone (PiFi Digi+):](https://www.aliexpress.us/item/2251832808898257.html)
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/pifi-case-alt.jpg" width="500">
 
 ## Infrared-sensor
