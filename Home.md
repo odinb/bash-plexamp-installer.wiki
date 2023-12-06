@@ -25,7 +25,8 @@ HifiBerry cards:<br /> https://www.hifiberry.com
 [Alternative HifiBerry clone (PiFi DAC+) card:](https://www.aliexpress.com/item/2255800477664436.html)
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DAC_Plus.jpg" width="300">
 
-More info on the PiFi Digi+ card:<br /> https://www.nielsmayer.com/xwiki/bin/view/Raspberry+Pi/Kodi+Audio+Heaven+With+PiFi+Digi+SPDIF+HAT+and+External+DAC
+More info on the PiFi Digi+ card:<br /> https://web.archive.org/web/20221201230211/http://www.nielsmayer.com/xwiki/bin/view/Raspberry+Pi/Kodi+Audio+Heaven+With+PiFi+Digi+SPDIF+HAT+and+External+DAC
+https://wiki.geekworm.com/DiGi%2B
 
 ## Hardware, PSU
 Power-supply used for minimizing noise from power-grid:<br /> <br />
