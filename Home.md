@@ -6,7 +6,7 @@ This is assuming the the "Raspberry Pi OS Lite" image.<br />
 
 
 ## Script
-The script will install nodeJS.v12, configure HiFiBerry-HAT or allo-HAT if you choose to, or set HDMI-as default for audio out, and installs Plexamp-Linux-headless.
+The script will install nodeJS, configure HiFiBerry-HAT or allo-HAT if you choose to, or set HDMI-as default for audio out, and installs Plexamp-Linux-headless.
 Plexamp will then run headless on the Raspberry Pi.
 It can be controlled with a Plexamp client on another device, like your smartphone or desktop computer.
 
