@@ -26,6 +26,7 @@ HifiBerry cards:<br /> https://www.hifiberry.com
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DAC_Plus.jpg" width="300">
 
 More info on the PiFi Digi+ card:<br /> https://web.archive.org/web/20221201230211/http://www.nielsmayer.com/xwiki/bin/view/Raspberry+Pi/Kodi+Audio+Heaven+With+PiFi+Digi+SPDIF+HAT+and+External+DAC
+
 https://wiki.geekworm.com/DiGi%2B
 
 ## Hardware, PSU
