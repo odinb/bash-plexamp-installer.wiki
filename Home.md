@@ -54,6 +54,10 @@ With additional HAT-cover and doorstep to stop it from moving around/slide off:<
 [Alternative case for the HifiBerry clone (PiFi Digi+):](https://www.aliexpress.us/item/2251832808898257.html)
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/pifi-case-alt.jpg" width="500">
 
+[End-result could be something like this:]
+<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp_WiiM_Speaker_A.png" width="500">
+
+
 ## Infrared-sensor
 Optional, not part of script:<br />
 Both of these clone PiFi-cards come with IR-sensor that works with lirc. However, there's GPIO conflicts by default.<br />
