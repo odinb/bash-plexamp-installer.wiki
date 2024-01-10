@@ -54,8 +54,9 @@ With additional HAT-cover and doorstep to stop it from moving around/slide off:<
 [Alternative case for the HifiBerry clone (PiFi Digi+):](https://www.aliexpress.us/item/2251832808898257.html)
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/pifi-case-alt.jpg" width="500">
 
-[End-result could be something like this:]
+End-result could be something like this:
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp_WiiM_Speaker_A.png" width="500">
+<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp_WiiM_Speaker_B.png" width="500">
 
 
 ## Infrared-sensor
