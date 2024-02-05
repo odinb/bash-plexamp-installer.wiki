@@ -29,7 +29,7 @@ More info on the PiFi Digi+ card:<br /> https://web.archive.org/web/202212012302
 
 https://wiki.geekworm.com/DiGi%2B
 
-Other supported cards:
+Other supported cards:<br />
 9038Q2M-based audiophonics cards https://www.audiophonics.fr/en/dac-and-interface-modules/audiophonics-dac-i-sabre-es9038q2m-raspberry-pi-i2s-spdif-pcm-dsd-usb-c-power-supply-p-12795.html
 
 Allo Boss DAC cards https://www.allo.com/sparky-dac.html
