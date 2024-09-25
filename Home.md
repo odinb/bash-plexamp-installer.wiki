@@ -34,7 +34,7 @@ Allo Boss DAC cards https://www.allo.com/sparky-dac.html
 
 JustBoom DAC/DIGI cards https://shop.justboom.co/collections/justboom
 
-SABRE 9038Q2M-based audiophonics cards https://www.audiophonics.fr/en/dac-and-interface-modules/audiophonics-dac-i-sabre-es9038q2m-raspberry-pi-i2s-spdif-pcm-dsd-usb-c-power-supply-p-12795.html
+Sabre 9038Q2M-based audiophonics cards https://www.audiophonics.fr/en/dac-and-interface-modules/audiophonics-dac-i-sabre-es9038q2m-raspberry-pi-i2s-spdif-pcm-dsd-usb-c-power-supply-p-12795.html
 
 ## Hardware, PSU
 Power-supply used for minimizing noise from power-grid:<br /> <br />
