@@ -1,12 +1,11 @@
 # PlexAmp Headless Music-player for Raspberry Pi
 Based on ARM64 HW.
 
-This is assuming the the "Raspberry Pi OS Lite" image.<br />
+This is assuming the the "Raspberry Pi OS Lite (64-bit)" image.<br />
 <br />
 
-
 ## Script
-The script will install nodeJS, configure HiFiBerry-HAT or allo-HAT if you choose to, or set HDMI-as default for audio out, and installs Plexamp-Linux-headless.
+The script will install nodeJS, configure HiFiBerry-HAT or other supported audio-HAT if you choose to, or set HDMI-as default for audio out, and installs Plexamp-Linux-headless.
 Plexamp will then run headless on the Raspberry Pi.
 It can be controlled with a Plexamp client on another device, like your smartphone or desktop computer.
 
@@ -17,22 +16,24 @@ Please note, below information is for illustrative purposes only, and was what w
 ## Hardware, sound
 HifiBerry cards:<br /> https://www.hifiberry.com
 
-[The HifiBerry clone (PiFi Digi+) used for testing:](https://www.aliexpress.us/item/2251832672966709.html)
+[The HifiBerry clone (PiFi Digi+) used for testing:](https://www.aliexpress.us/item/2255800976633768.html)
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DIGI_Plus.jpeg" width="300">
-<br /> [Secondary link.](https://www.aliexpress.us/item/2251832602908689.html)
+<br /> [Secondary link.](https://www.aliexpress.us/item/3256807765255755.html)
+<br /> [Tertriary link.] (https://www.aliexpress.us/item/2251832602908689.html)
 <br /> 
 
 [Alternative HifiBerry clone (PiFi DAC+) card:](https://www.aliexpress.us/item/32753605687.html)
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DAC_Plus.jpg" width="300">
 
-More info on the PiFi Digi+ card:<br /> https://web.archive.org/web/20221201230211/http://www.nielsmayer.com/xwiki/bin/view/Raspberry+Pi/Kodi+Audio+Heaven+With+PiFi+Digi+SPDIF+HAT+and+External+DAC
+[Alternative search on AliExpress for HifiBerry clones:](https://www.aliexpress.us/w/wholesale-PIFI-Digi-DAC%2BHIFI-DAC-Audio-Sound-Card-Module-I2S.html)
 
-https://wiki.geekworm.com/DiGi%2B
+More info on the PiFi Digi+ card:<br /> https://web.archive.org/web/20221201230211/http://www.nielsmayer.com/xwiki/bin/view/Raspberry+Pi/Kodi+Audio+Heaven+With+PiFi+Digi+SPDIF+HAT+and+External+DAC
 
 Other supported cards:<br />
 Allo Boss DAC cards https://www.allo.com/sparky-dac.html
 
-JustBoom DAC/DIGI cards https://shop.justboom.co/collections/justboom
+JustBoom DAC/DIGI cards https://www.seeedstudio.com/JustBoom-Digi-HAT-for-the-Raspberry-Pi-p-2852.html<br />
+https://ameridroid.com/products/justboom-dac-universal
 
 Sabre 9038Q2M-based audiophonics cards https://www.audiophonics.fr/en/dac-and-interface-modules/audiophonics-dac-i-sabre-es9038q2m-raspberry-pi-i2s-spdif-pcm-dsd-usb-c-power-supply-p-12795.html
 
@@ -47,7 +48,7 @@ Power-supply used for minimizing noise from power-grid:<br /> <br />
 
 ## Hardware, case
 Case used for fan-less design:<br /> <br />
-[eBay1](https://www.ebay.com/itm/254561936466) [eBay2](https://www.ebay.com/itm/265505256312): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/s-l500.jpg" width="300">
+[eBay1](https://www.ebay.com/itm/402979942364) [eBay2](https://www.ebay.com/itm/388518756186): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/s-l500.jpg" width="300">
 [Amazon](https://www.amazon.com/Geekworm-Raspberry-Ultra-Thin-Aluminum-Compatible/dp/B07X5Y81C6/): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/CNC_Heatsink-case.jpg" width="300">
 <br />
 
@@ -58,13 +59,9 @@ With additional HAT-cover:<br /> https://www.amazon.com/Raspberry-Universal-Prot
 With additional HAT-cover and doorstop to stop it from moving around/slide off:<br /> https://www.amazon.com/gp/product/B01MFEC211<br />
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp-HAT2.jpg" width="300">
 
-[Alternative case for the HifiBerry clone (PiFi Digi+):](https://www.aliexpress.us/item/2251832808898257.html)
-<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/pifi-case-alt.jpg" width="500">
-
 End-result could be something like this:<br />
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp_WiiM_Speaker_A.png" width="500">
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp_WiiM_Speaker_B.png" width="500">
-
 
 ## Infrared-sensor
 Optional, not part of script:<br />
