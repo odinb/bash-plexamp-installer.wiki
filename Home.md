@@ -63,8 +63,8 @@ Supposedldly, for a Pi‑based streamer feeding an external DAC over USB, Toslin
 If your audio chain is well‑designed (galvanic isolation, separate PSU for the DAC/amp), changing the Pi PSU typically yields little or no audible difference.
 
 Basically the theory is, if you use:
-USB DAC with good internal regulation → the official supply is usually fine
-HAT DAC powered directly from the Pi 5 V rail → cleaner PSU can help
+- USB DAC with good internal regulation → the official supply is usually fine
+- HAT DAC powered directly from the Pi 5 V rail → cleaner PSU can help
 
 Most audible improvements actually come from DAC isolation, not just the PSU.
 
