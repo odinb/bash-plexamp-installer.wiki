@@ -71,7 +71,7 @@ End-result could be something like this:<br />
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp_WiiM_Speaker_A.png" width="500">
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp_WiiM_Speaker_B.png" width="500">
 
-For the Raspberry Pi 5, the Argon NEO 5 M.2 NVME PCIE Case is really nice:<br /> https://www.amazon.com/Argon-NVME-PCIE-Aluminum-Built/dp/B0CRH8V95R<br />
+For the Raspberry Pi 5, the [Argon NEO 5 M.2 NVME PCIE Case](https://argon40.com/products/argon-neo-5-m-2-nvme-for-raspberry-pi-5) is really nice:<br /> https://www.amazon.com/Argon-NVME-PCIE-Aluminum-Built/dp/B0CRH8V95R<br />
 <br /><img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Argon_NEO_NVME-case.jpg" width="450">
 
 End-result could be something like this:<br />
