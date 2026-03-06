@@ -41,6 +41,7 @@ Sabre 9038Q2M-based audiophonics cards https://www.audiophonics.fr/en/dac-and-in
 Alterntively, you can try a USB Audio-card, personally this one has been tested:
 [S.M.S.L. PO100 2024:](https://www.smsl-audio.com/portal/product/detail/id/903.html), it uses the XMOS XU316 chip for bit-perfect audio with Plexamp Headless.<br />
 Amazon should have them: https://www.amazon.com/dp/B09W5NN5WM
+<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/SMSL_PO100_2024.jpg" width="450">
 
 ## Hardware, PSU
 Power-supply used for minimizing noise from power-grid:<br /> <br />
@@ -51,7 +52,7 @@ Power-supply used for minimizing noise from power-grid:<br /> <br />
 <br /> https://www.amazon.com/iPower-Noise-Power-Supply-Adapter/dp/B0847SVCKT/130-5090343-5619340<br />
 <br /> or just the OEM PSU for the RPi5 (apparently it is low noise): https://www.raspberrypi.com/products/27w-power-supply/
 <br /> or from Microcenter: https://www.microcenter.com/product/671926/27W_USB-C_PSU_-_White
-
+<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/PSU_RPi5.jpg" width="450">
 
 ## Hardware, case
 Case used for fan-less design:<br /> <br />
