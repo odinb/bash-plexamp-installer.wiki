@@ -62,6 +62,13 @@ Power-supply used for minimizing noise from power-grid:<br /> <br />
 Supposedldly, for a Pi‑based streamer feeding an external DAC over USB, Toslink, or well‑isolated I2S HAT, many people find the official supply perfectly fine, because the DAC’s own regulation and isolation dominate audible noise.
 If your audio chain is well‑designed (galvanic isolation, separate PSU for the DAC/amp), changing the Pi PSU typically yields little or no audible difference.
 
+Basically the theory is, if you use:
+USB DAC with good internal regulation → the official supply is usually fine
+HAT DAC powered directly from the Pi 5 V rail → cleaner PSU can help
+
+Most audible improvements actually come from DAC isolation, not just the PSU.
+
+
 ## Hardware, case
 Case used for fan-less design:<br /> <br />
 [eBay1](https://www.ebay.com/itm/388518756186) [eBay2](https://www.ebay.com/itm/358135446567): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/s-l500.jpg" width="300">
