@@ -43,6 +43,11 @@ Alterntively, you can try a USB Audio-card, personally this one has been tested:
 Amazon should have them: https://www.amazon.com/dp/B09W5NN5WM<br />
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/SMSL_PO100_2024.jpg" width="300">
 
+An optional USB Audio-card could be this one:
+[DoukAudio U2 USB to SPDIF Converter & DDC Reclocker:](https://doukaudio.com/products/usb-to-spdif-converter-xmos-xu316-coaxial-optical-toslink-ddc-digital-interface), it also uses the XMOS XU316 chip for bit-perfect audio with Plexamp Headless.<br />
+Amazon should have them: https://www.amazon.com/DoukAudio-USB-SPDIF-Converter-Audiophiles/dp/B0FXGLXPM2<br />
+<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Douk_Audio_U2.jpg" width="300">
+
 ## Hardware, PSU
 Power-supply used for minimizing noise from power-grid:<br /> <br />
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/ifi_Standard.jpg" width="120">
