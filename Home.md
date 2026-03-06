@@ -42,7 +42,7 @@ Alterntively, you can try a USB Audio-card, personally this one has been tested:
 [S.M.S.L. PO100 2024:](https://www.smsl-audio.com/portal/product/detail/id/903.html), it uses the XMOS XU316 chip for bit-perfect audio with Plexamp Headless.<br />
 Amazon should have them: https://www.amazon.com/dp/B09W5NN5WM
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/SMSL_PO100_2024.jpg" width="450">
-
+<br />
 ## Hardware, PSU
 Power-supply used for minimizing noise from power-grid:<br /> <br />
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/ifi_Standard.jpg" width="120">
