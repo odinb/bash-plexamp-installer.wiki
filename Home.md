@@ -55,9 +55,12 @@ Power-supply used for minimizing noise from power-grid:<br /> <br />
 <br />
 <br /> https://www.amazon.com/iFi-SilentPower-iPower2-Upgrade-Electronics/dp/B08Y57ZPP3
 <br /> https://www.amazon.com/iPower-Noise-Power-Supply-Adapter/dp/B0847SVCKT/130-5090343-5619340<br />
-<br /> or just the OEM PSU for the RPi5 (apparently it is low noise): https://www.raspberrypi.com/products/27w-power-supply/
+<br /> or just the OEM PSU for the RPi5: https://www.raspberrypi.com/products/27w-power-supply/
 <br /> or from Microcenter: https://www.microcenter.com/product/671926/27W_USB-C_PSU_-_White<br />
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/PSU_RPi5.jpg" width="300">
+
+Supposedldly, for a Pi‑based streamer feeding an external DAC over USB, Toslink, or well‑isolated I2S HAT, many people find the official supply perfectly fine, because the DAC’s own regulation and isolation dominate audible noise.
+If your audio chain is well‑designed (galvanic isolation, separate PSU for the DAC/amp), changing the Pi PSU typically yields little or no audible difference.
 
 ## Hardware, case
 Case used for fan-less design:<br /> <br />
