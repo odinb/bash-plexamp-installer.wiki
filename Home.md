@@ -2,10 +2,9 @@
 Based on ARM64 HW.
 
 This is assuming the the "Raspberry Pi OS Lite (64-bit)" image.<br />
-<br />
 
 ## Script
-The script will install nodeJS, configure HiFiBerry-HAT or other supported audio-HAT if you choose to, or set HDMI-as default for audio out, and installs Plexamp-Linux-headless.
+The script will install Node.js, configure HiFiBerry-HAT, other supported audio-HAT or USB Audio if you choose to, or set HDMI-as default for audio out, and then installs Plexamp-Linux-headless.
 Plexamp will then run headless on the Raspberry Pi.
 It can be controlled with a Plexamp client on another device, like your smartphone or desktop computer.
 
@@ -16,14 +15,16 @@ Please note, below information is for illustrative purposes only, and was what w
 ## Hardware, sound
 HifiBerry cards:<br /> https://www.hifiberry.com
 
-[The HifiBerry clone (PiFi Digi+) used for testing:](https://www.aliexpress.us/item/2255800976633768.html)
+[The HifiBerry clone (PiFi Digi+) used for testing:](https://www.aliexpress.us/item/2251832868289924.html)
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DIGI_Plus.jpeg" width="300">
-<br /> [Secondary link.](https://www.aliexpress.us/item/3256807765255755.html)
-<br /> [Tertriary link.](https://www.aliexpress.us/item/2251832602908689.html)
+<br /> [Secondary link.](https://www.aliexpress.us/item/3256803412556700.html)
+<br /> [Tertriary link.](https://www.aliexpress.us/item/3256809103113216.html)
 <br /> 
 
-[Alternative HifiBerry clone (PiFi DAC+) card:](https://www.aliexpress.us/item/32753605687.html)
+[Alternative HifiBerry clone (PiFi DAC+) card:](https://www.aliexpress.us/item/3256809534313955.html)
 <br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DAC_Plus.jpg" width="300">
+<br /> [Secondary link.](https://www.aliexpress.us/item/3256809542478873.html)
+<br /> [Tertriary link.](https://www.aliexpress.us/item/2251832659544047.html)
 
 [Alternative search on AliExpress for HifiBerry clones:](https://www.aliexpress.us/w/wholesale-PIFI-Digi-DAC%2BHIFI-DAC-Audio-Sound-Card-Module-I2S.html)
 
@@ -37,6 +38,10 @@ https://ameridroid.com/products/justboom-dac-universal
 
 Sabre 9038Q2M-based audiophonics cards https://www.audiophonics.fr/en/dac-and-interface-modules/audiophonics-dac-i-sabre-es9038q2m-raspberry-pi-i2s-spdif-pcm-dsd-usb-c-power-supply-p-12795.html
 
+Alterntively, you can try a USB Audio-card, personally this one has been tested:
+[S.M.S.L. PO100 2024:](https://www.smsl-audio.com/portal/product/detail/id/903.html), it uses the XMOS XU316 chip for bit-perfect audio with Plexamp Headless.<br />
+Amazon should have them: https://www.amazon.com/dp/B09W5NN5WM
+
 ## Hardware, PSU
 Power-supply used for minimizing noise from power-grid:<br /> <br />
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/ifi_Standard.jpg" width="120">
@@ -44,6 +49,8 @@ Power-supply used for minimizing noise from power-grid:<br /> <br />
 <br />
 <br /> https://www.amazon.com/iFi-SilentPower-iPower2-Upgrade-Electronics/dp/B08Y57ZPP3
 <br /> https://www.amazon.com/iPower-Noise-Power-Supply-Adapter/dp/B0847SVCKT/130-5090343-5619340
+<br /> or just the OEM PSU for the RPi5 (apparently it is low noise): https://www.raspberrypi.com/products/27w-power-supply/
+<br /> or from Microcenter: https://www.microcenter.com/product/671926/27W_USB-C_PSU_-_White
 
 
 ## Hardware, case
