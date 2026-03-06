@@ -76,6 +76,7 @@ For the Raspberry Pi 5, the Argon NEO 5 M.2 NVME PCIE Case is really nice:<br />
 
 End-result could be something like this:<br />
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/SMSL.jpg" width="500">
+<img src="https://github.com/odinb/bash-plexamp-installer/blob/main/SMSL_PO100.jpg" width="500">
 
 ## Infrared-sensor
 Optional, not part of script:<br />
