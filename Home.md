@@ -48,7 +48,7 @@ Power-supply used for minimizing noise from power-grid:<br /> <br />
 <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/ifi_X.jpg" width="120">
 <br />
 <br /> https://www.amazon.com/iFi-SilentPower-iPower2-Upgrade-Electronics/dp/B08Y57ZPP3
-<br /> https://www.amazon.com/iPower-Noise-Power-Supply-Adapter/dp/B0847SVCKT/130-5090343-5619340
+<br /> https://www.amazon.com/iPower-Noise-Power-Supply-Adapter/dp/B0847SVCKT/130-5090343-5619340<br />
 <br /> or just the OEM PSU for the RPi5 (apparently it is low noise): https://www.raspberrypi.com/products/27w-power-supply/
 <br /> or from Microcenter: https://www.microcenter.com/product/671926/27W_USB-C_PSU_-_White
 
