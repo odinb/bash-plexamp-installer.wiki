@@ -1,3 +1,12 @@
+## Table of Contents
+- [PlexAmp Headless Music-player for Raspberry Pi](#plexamp-headless-music-player-for-raspberry-pi)
+  - [Script](#script)
+  - [Hardware, sound](#hardware-sound)
+  - [Hardware, PSU](#hardware-psu)
+  - [Hardware, case](#hardware-case)
+  - [Infrared-sensor](#infrared-sensor)
+  - [Creating the image, and running the setup script](#creating-the-image-and-running-the-setup-script)
+
 # PlexAmp Headless Music-player for Raspberry Pi
 Based on ARM64 HW.
 
